@@ -14,7 +14,6 @@ body {
     min-height: 100vh;
 }
 
-/* Bagian About Me di Desktop */
 .container {
     display: flex;
     justify-content: center;
